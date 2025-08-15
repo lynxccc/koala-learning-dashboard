@@ -1,0 +1,146 @@
+{
+  "collection_order": [
+    "工程实践系列教学",
+    "Koalamodule新工科机电一体系列教学",
+    "工科生理论课程",
+    "创作经验",
+    "浙大机械记录",
+    "考拉欧洲行20240122-20240207",
+    "直播切片",
+    "讲座与分享会",
+    "未分类"
+  ],
+  "surveys": [
+    {
+      "collection_name":"工程实践系列教学",
+      "entries":[
+        {
+          "title":"机械工程入门必看",
+          "image_url":"/SurveyImages/干_1_机械工程入门必看.jpg",
+          "description_html":"<p>机械工程入门必看</p>"
+        }
+      ]    
+    },
+    {
+      "collection_name": "Koalamodule新工科机电一体系列教学",
+      "entries": [
+        {
+        "title":"考拉模组们",
+        "image_url":"/SurveyImages/干_2_考拉创业产品介绍与应用.jpg",
+        "description_html": "<p>考拉模组们是考拉在新工科机电一体化领域的创业产品，包含了多种基本机电模块，适合教学和实践。</p>"
+        },
+        {
+        "title":"考拉直线模组新老版本",
+        "image_url":"/SurveyImages/干_3_考拉直线模组新老版本.jpg",
+        "description_html": "<p>考拉模组们是考拉在新工科机电一体化领域的创业产品，包含了多种基本机电模块，适合教学和实践。</p>"
+        },
+        {
+        "title":"三维建模与机械设计",
+        "image_url":"/SurveyImages/干_4_三维建模与机械设计.jpg",
+        "description_html": "<p>分三挡对机械设计小白进行教学</p>"
+        },
+        {
+          "title": "电控 (单片机底层原理)",
+          "image_url": "/SurveyImages/干_5_电控_单片机底层逻辑.jpg",
+          "description_html": "<p>讲得非常好，结合真空管、半导体二级、三极管发展史服用更佳</p>"
+        },
+        {
+          "title": "电控 (Arduino UNO入门)",
+          "image_url": "/SurveyImages/干_6_电控_基于Arduino的入门.jpg",
+          "description_html": "<p>这几个视频是入门基础，介绍步进电机控制的应用，建议按顺序从头学习到底。</p><ul><li>Arduino基础</li><li>步进电机驱动</li><li>串口通信</li><li>加减速算法</li></ul>"
+        },
+        {
+          "title": "电控 (基于三轴运动平台)",
+          "image_url": "/SurveyImages/干_7_电控_基于三轴运动平台的数控系统.jpg",
+          "description_html": "<p>完成这部分的学习之后，建议了解<strong>Marlin固件、Klipper固件</strong>等相关方案，这部分是更成熟的数控方案。</p>"
+        },
+        {
+          "title": "电控 (进阶,Arduino/ESP32)",
+          "image_url": "/SurveyImages/干_8_电控_进阶电机及传感器控制等.jpg",
+          "description_html": "<p>这几个视频是进阶内容，介绍了更复杂的控制逻辑和应用。</p><ul><li>PID控制</li><li>步进电机控制</li><li>串口通信</li></ul>"
+        }
+        
+      ]
+    },
+    {
+      "collection_name": "工科生理论课程",
+      "entries": [
+        {
+          "title": "信号处理与控制理论",
+          "image_url": "/SurveyImages/干_9_专业课_信号分析和控制理论.jpg",
+          "description_html": "<p>巨牛</p>"
+        },
+        {
+          "title": "材力、理力实践",
+          "image_url": "/SurveyImages/default_1.png",
+          "description_html": "<p>巨牛</p>"
+        }           
+      ]
+    },
+    {
+      "collection_name": "讲座与分享会",
+      "entries": [
+        {
+          "title": "讲座区_官方",
+          "image_url": "/SurveyImages/讲座区_官方.jpg",
+          "description_html": "<p>浙大、华为，外校嘉宾。</p>"
+        },
+        {
+          "title": "工科生涯规划与新工科",
+          "image_url": "/SurveyImages/工科生涯规划与新工科.jpg",
+          "description_html": "<p>考拉对新时代大工科融合趋势下工科教育、学习及应用的分析和思考。</p>"
+        }
+      ]
+    },
+    {
+      "collection_name": "考拉欧洲行20240122-20240207",
+      "entries": [
+        {
+          "title": "考拉欧洲旅行2024",
+          "image_url": "/SurveyImages/考拉欧洲旅行2024.jpg",
+          "description_html": "<p>记录了在欧洲各国的访学见闻。</p>"
+        }
+      ]
+    },
+    {
+      "collection_name": "创作经验",
+      "entries": [
+        {
+          "title": "创作与装备分享",
+          "image_url": "/SurveyImages/创作与装备分享.jpg",
+          "description_html": "<p>分享高质量Vlog的制作经验和工作流。</p>"
+        }
+      ]
+    },
+    {
+      "collection_name": "直播切片",
+      "entries": [
+        {
+          "title": "直播回放",
+          "image_url": "/SurveyImages/直播回放.jpg",
+          "description_html": "<p>考拉写毕业论文时的调剂。</p>"
+        }
+      ]
+    },
+    {
+      "collection_name": "未分类",
+      "entries": [
+        {
+          "title": "生活区与抽象区",
+          "image_url": "/SurveyImages/生活区与抽象区.jpg",
+          "description_html": "<p>潮汕美食分享，生活记录等</p>"
+        },
+        {
+          "title": "读评论区",
+          "image_url": "/SurveyImages/读评论区.jpg",
+          "description_html": "<p>考拉读评论回复</p>"
+        },
+        {
+          "title": "展会、学生机械实践案例",
+          "image_url": "/SurveyImages/开眼界系列.jpg",
+          "description_html": "<p>其他未分类内容</p>"
+        }
+      ]
+    }
+  ]
+}

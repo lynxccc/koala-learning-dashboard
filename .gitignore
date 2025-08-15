@@ -1,0 +1,47 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 以上是默认的，以下是我的
+
+
+# Python
+__pycache__/
+*.pyc
+scraper/venv/
+scraper/build/
+scraper/dist/
+scraper/*.spec
+
+# ChromeDriver
+scraper/chromedriver
+scraper/chromedriver.exe
+
+# Node.js / Vite
+frontend/node_modules/
+frontend/dist/
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
